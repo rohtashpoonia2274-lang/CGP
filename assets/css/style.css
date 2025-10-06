@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+
+.main-logo {
+    max-width: 99px;
+}
+
+.nav-items {
+    max-width: 656px;
+    width: 100%;
+    gap: 60px;
+}
+
+.navlinks {
+    gap: 60px !important;
+    font-family: "EB Garamond", serif;
+}
+
+.nav-link-images {
+    gap: 60px;
+}
+
+.hero-main {
+    background: url(/assets/images/png/hero-bg.png);
+    background-repeat: no-repeat;
+    background-position: fixed;
+    background-position: center;
+    max-width: 837px;
+    width: 100%;
+    padding-top: 76px;
+}
+
+.hero-main span {
+    font-size: 18px;
+    font-family: "Inder", sans-serif;
+}
+
+.hero-main h1 {
+    padding-top: 23px;
+    padding-bottom: 78px;
+    font-size: 60px;
+    font-family: "EB Garamond", serif;
+}
+
+.luxury-main {
+    background: url(/assets/images/png/lexury-section.png);
+    background-repeat: no-repeat;
+    background-position: fixed;
+    background-position: center;
+    height: 803px;
+}
+
+.card {
+    border: none !important;
+}
+
+.card-sec-heading h2 {
+    font-size: 48px;
+}
+
+.card-sec-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card-body {
+    text-align: center !important;
+}
+
+.Sewing-machine-main h2 {
+    font-size: 148px;
+    text-align: center;
+    color: #333333;
+    opacity: 50%;
+    transform: translateY(55px);
+}
